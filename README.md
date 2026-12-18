@@ -42,7 +42,7 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
 
 Before inspecting network traffic, we must first install Wireshark on the Windows 10 VM. Wireshark is a network protocol analyzer (commonly referred to as a packet analyzer or packet sniffer) that allows us to capture, inspect, and analyze network traffic.
 
-To download Wireshark, visit the official website: https://www.wireshark.org/
+To download Wireshark, visit the official website: https:[Wireshark Download](https://www.wireshark.org/ )
 
 Once Wireshark is installed, use Remote Desktop Protocol (RDP) to connect to the Windows 10 VM. After successfully logging in, launch Wireshark.
 With our Azure environment configured and Wireshark running, we're ready to begin inspecting network traffic between our Azure Virtual Machines, starting with ICMP traffic. 
@@ -159,6 +159,7 @@ TCP port 3389 is the default port used by RDP. We will use this filter rather th
 
 <p align="center">
 <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/88756a73-70e5-4b8b-a2c3-4298dc728a1c" />
+
 <p>
   One thing worth noting is the continuous stream of network packets displayed in Wireshark after applying the filter. This is because an active RDP session involves ongoing communication between the remote computer (Windows 10 VM) and the client machine (PC). This communication includes screen updates, user input, and other session-related data.
 
@@ -166,3 +167,9 @@ Even when we're not actively interacting with the remote computer, RDP may conti
 
 Think of RDP like a live video stream: even when you're not actively interacting with the computer, it may continue transmitting updates to keep the remote desktop synchronized with what you see on your local screen.
 </p>
+
+<br>
+
+<br />
+
+This officially concludes the NSG and Protocols tutorial.
