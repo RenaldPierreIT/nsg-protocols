@@ -42,7 +42,7 @@ In this tutorial, we observe various network traffic to and from Azure Virtual M
 
 Before inspecting network traffic, we must first install Wireshark on the Windows 10 VM. Wireshark is a network protocol analyzer (commonly referred to as a packet analyzer or packet sniffer) that allows us to capture, inspect, and analyze network traffic.
 
-To download Wireshark, visit the official website: [Wireshark link](https://www.wireshark.org/ )
+To download Wireshark, visit the official website: [Wireshark website](https://www.wireshark.org/ )
 
 Once Wireshark is installed, use Remote Desktop Protocol (RDP) to connect to the Windows 10 VM. After successfully logging in, launch Wireshark.
 With our Azure environment configured and Wireshark running, we're ready to begin inspecting network traffic between our Azure Virtual Machines, starting with ICMP traffic. 
