@@ -170,6 +170,4 @@ Think of RDP like a live video stream: even when you're not actively interacting
 
 <br>
 
-<br />
-
 This officially concludes the NSG and Protocols tutorial.
